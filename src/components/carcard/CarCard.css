@@ -56,3 +56,28 @@
     float: right;
     cursor: pointer;
 }
+
+.car-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    margin-top: 15px;
+    flex-wrap: wrap;
+}
+
+.car-card .car-buttons button {
+    background: #159cff;
+    color: white;
+    border: none;
+    border-radius: 25px;
+    padding: 10px 15px;
+    cursor: pointer;
+}
+
+.car-card .car-buttons button:hover {
+    background: #0077cc;
+}
+
+.car-card .car-buttons .delete-btn {
+    background: #b83232;
+}

@@ -14,13 +14,17 @@ const CarCard = ({ id, brand, model, year, price, type, image, onDelete, onEdit 
         <p>Year: {year}</p>
         <p>Price: {price}</p>
         <p>Type: {type}</p>
-        <button type="button">View Details</button>
-        <button onClick={(e) => { e.stopPropagation(); onDelete(id); }}>
-          Delete
-        </button>
-        <button onClick={(e) => { e.stopPropagation(); onEdit(); }}>
-          Edit
-        </button>
+        <div className="car-buttons">
+          <button onClick={(e) => { e.stopPropagation(); setShowDetails(true); }}>
+            View Details
+          </button>
+          <button className="delete-btn" onClick={(e) => { e.stopPropagation(); onDelete(id); }}>
+            Delete
+          </button>
+          <button onClick={(e) => { e.stopPropagation(); onEdit(); }}>
+            Edit
+          </button>
+        </div>
       </div>
 
       {showDetails && (
